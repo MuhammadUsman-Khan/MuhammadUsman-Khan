@@ -109,14 +109,14 @@ I approach problems with a balance of **statistical reasoning, model performance
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MuhammadUsman-Khan&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=00D4FF&text_color=ffffff&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=MuhammadUsman-Khan&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=00D4FF&text_color=ffffff&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadUsman-Khan&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&langs_count=8)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=MuhammadUsman-Khan&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&langs_count=8)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=MuhammadUsman-Khan&theme=transparent&hide_border=true)
 
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MuhammadUsman-Khan&theme=github-dark&hide_border=true&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&area_color=1f6feb)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MuhammadUsman-Khan&theme=github-dark&hide_border=true&bg_color=0d1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&area_color=1f6feb)
 
 </div>
 
@@ -148,7 +148,7 @@ I believe strong AI systems are built through **consistent learning, experimenta
 
 <div align="center">
 
-![Github Trophies](https://github-profile-trophy.vercel.app/?username=MuhammadUsman-Khan&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
+![Github Trophies](https://github-profile-trophy-unserori.vercel.app/?username=MuhammadUsman-Khan&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
 
 
 </div>
