@@ -148,7 +148,7 @@ I believe strong AI systems are built through **consistent learning, experimenta
 
 <div align="center">
 
-![Github Trophies](https://github-profile-trophy-unserori.vercel.app/?username=MuhammadUsman-Khan&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
+![Github Trophies](https://github-profile-trophy-unserori.vercel.app/?username=MuhammadUsman-Khan&theme=darkhub&no-frame=false&no-bg=false&margin-w=4)
 
 
 </div>
